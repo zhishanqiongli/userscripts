@@ -7,6 +7,7 @@
 | 脚本 | 功能 | 当前版本 | 安装 |
 | --- | --- | --- | --- |
 | [Chat01 模型筛选器](scripts/chat01-model-filter/) | 在 Chat01 发现页按模型筛选公开问答卡片，兼容 SPA 站内跳转 | `1.1.3` | [安装](https://raw.githubusercontent.com/zhishanqiongli/userscripts/main/scripts/chat01-model-filter/chat01-model-filter.user.js) |
+| [v0 草稿会话清理器](scripts/v0-draft-chat-cleaner/) | 手动启动后逐条归档 v0 Draft 列表中的会话，支持数量上限、延迟和停止控制 | `0.2.0` | [安装](https://raw.githubusercontent.com/zhishanqiongli/userscripts/main/scripts/v0-draft-chat-cleaner/v0-draft-chat-cleaner.user.js) |
 
 ## 安装
 
@@ -23,8 +24,12 @@
 ├── README.md
 ├── LICENSE
 └── scripts/
-    └── chat01-model-filter/
-        ├── chat01-model-filter.user.js
+    ├── chat01-model-filter/
+    │   ├── chat01-model-filter.user.js
+    │   ├── README.md
+    │   └── CHANGELOG.md
+    └── v0-draft-chat-cleaner/
+        ├── v0-draft-chat-cleaner.user.js
         ├── README.md
         └── CHANGELOG.md
 ```
